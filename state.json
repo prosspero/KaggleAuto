@@ -1,6 +1,6 @@
 {
   "current_account_index": 4,
-  "current_session_start": "2026-11-23T13:56:39.666471+00:00",
+  "current_session_start": "2026-12-05T14:01:36.462571+00:00",
   "quota": {
     "mangeshwagh91": {
       "used_hours": 30.5793,
@@ -31,11 +31,6 @@
   "last_health_ok": true,
   "consecutive_failures": 0,
   "history": [
-    {
-      "time": "2026-12-04T01:45:07.145041+00:00",
-      "event": "rotate_failed",
-      "reason": "cold_start_failed"
-    },
     {
       "time": "2026-12-04T03:28:36.825960+00:00",
       "event": "rotate_failed",
@@ -180,6 +175,11 @@
       "time": "2026-12-05T12:53:33.334925+00:00",
       "event": "rotate_failed",
       "reason": "cold_start_failed"
+    },
+    {
+      "time": "2026-12-05T14:01:36.462592+00:00",
+      "event": "cold_start",
+      "account": "mangesh91"
     }
   ],
   "last_rotation": "2026-11-23T13:56:39.666490+00:00"
