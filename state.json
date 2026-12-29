@@ -19,7 +19,7 @@
       "week_start": "2026-11-15T00:00:00+00:00"
     },
     "mangesh91": {
-      "used_hours": 1532.0329,
+      "used_hours": 1952.2576,
       "week_start": "2026-12-27T00:00:00+00:00"
     },
     "mangesh919": {
@@ -31,11 +31,6 @@
   "last_health_ok": true,
   "consecutive_failures": 0,
   "history": [
-    {
-      "time": "2026-12-16T10:31:56.603489+00:00",
-      "event": "rotate_failed",
-      "reason": "cold_start_failed"
-    },
     {
       "time": "2026-12-16T11:28:40.484653+00:00",
       "event": "rotate_failed",
@@ -178,6 +173,11 @@
     },
     {
       "time": "2026-12-28T23:59:17.497928+00:00",
+      "event": "rotate_failed",
+      "reason": "health_failure"
+    },
+    {
+      "time": "2026-12-29T15:40:27.646442+00:00",
       "event": "rotate_failed",
       "reason": "health_failure"
     }
